@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin: 50px;
+            padding: 8px; }
+        header{ 
+            text-align: center;}
+
+        input[type="text"],
+        input[type="number"],
+        input[type="email"],
+        input[type="date"]
+        ,select,textarea{
+            
+            width: 250px;
+            padding: 10px;
+            border: 1px solid rgb(78, 62, 62);
+            border-radius: 6px;}
+
+        .container{
+            background-color: rgb(245, 245, 220);
+            padding: 15px;
+            border: 1px solid rgba(157, 102, 150, 0.938);
+            border-radius: 4px; 
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 1);}
+
+        fieldset{
+            background-color: white;
+            border: 1px solid rgb(78, 62, 62);
+            border-radius: 6px;}
+
+        input[type="submit"]{
+            background-color: rgb(28, 28, 45);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 5px;
+            display: block;
+            margin: auto;
+            cursor: pointer;
+}
+
+        h2{margin-top: 25px;}
+        input[type="checkbox"]{margin-right: 6px;}
+
+</style>
+</head>
+
+<body>
+<form action="">
+ <div class="container"> 
+    <header>
+     <h1>Student Registration form</h1>
+     <p>fill out the form to apply for the training courses.you can consider your application accepted after you receive a confirmation email.</p>
+ </header>
+<hr>
+    
+    <h2>Student Information:</h2>
+    <p>Full Name:</p>
+    <input type="text" name="name" placeholder="First Name"> <input type="text" name="name" placeholder="Last Name">
+
+    <p>Father Name:</p>
+    <input type="text" name="father name" placeholder="Father Name" >
+
+    <p><fieldset>
+        <legend>Gender</legend>
+        <input type="radio" name="male" id="male">Male <input type="radio" name="female" id="female">Female
+    </fieldset></p>
+
+    <p>Address:</p>
+    <textarea name="Address" id="" cols="30" rows="5" placeholder="Enter your Address"></textarea>
+
+     <p>Date of Birth:</p>
+    <input type="date" name="Date of birth" id="Date of birth">
+
+        <p>CNIC Number:</p>
+        <input type="number" name="cnic number" id="cnic number" placeholder="42301123456">
+
+        <h2>Contact Information:</h2>
+        <p>Mobile Number:</p>
+        <input type="number" name="mobile number" id="mobile number" placeholder="0331234567">
+
+        <p>Email ID:</p>
+        <input type="email" name="email" id="email" placeholder="example@gmail.com">
+
+        <h2>Course Details:</h2>
+        <p>Department</p>
+        <input type="text" name="department" placeholder="Enter your Department">
+
+        <p>Courses:</p>
+        <select name="courses" id="courses">
+            <option value="">--Select a Course--</option>
+            <option value="Ai and Data Science">Ai and Data Science</option>
+            <option value="Web and App Development">Web And App Development</option>
+            <option value="Graphic Designing">Graphic Designing</option>
+            <option value="Vedio Editing">Vedio Editing</option>
+            <option value="Digital Marketing">Digital Marketing</option>
+        </select>
+
+        <h2>Educational Information:</h2>
+        <p>Last Qualification:</p>
+        <input type="checkbox" name="Qualification" id="Qualification">Matric
+        <input type="checkbox" name="Qualification" id="Qualification">Intermidiate
+        <input type="checkbox" name="Qualification" id="Qualification">Graduation
+
+        <p>Certificate/Degree Image:</p>
+        <input type="file" name="degree" id="degree">
+
+        <h3>Terms and Conditions:</h3>
+        <ol>
+            <li>I certify that the above information is provided by me is correct.</li>
+            <li>I undertake to submit all the documents in original for verification</li>
+        </ol>
+
+      <p> <input type="submit" value="Register Now"></p>
+      </div>
+    </form>
+
+</body>
+</html>
